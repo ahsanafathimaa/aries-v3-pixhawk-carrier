@@ -1,0 +1,15 @@
+# KiCad lock / backup / history files
+~*.lck
+*.bak
+*.bak_*
+*.kicad_prl
+.history/
+*-backups/
+_autosave-*
+fp-info-cache
+
+# Fabrication outputs (regenerate from KiCad)
+gerbers/
+*.gbr
+*.drl
+*.zip
